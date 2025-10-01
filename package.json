@@ -1,9 +1,12 @@
 {
   "name": "kambove-backend",
   "version": "1.0.0",
-  "description": "Backend API for Kambove Enterprises contact form",
+  "description": "Backend API for Kambove Enterprises",
   "main": "api/contact.js",
   "dependencies": {
     "nodemailer": "^6.9.7"
+  },
+  "engines": {
+    "node": ">=18.x"
   }
 }
